@@ -1,0 +1,32 @@
+{
+  "sourceName": "BMKG - Konsentrasi Partikulat PM2.5",
+  "sourceUrl": "https://www.bmkg.go.id/kualitas-udara/pm25/",
+  "snapshotAt": "2026-05-25T14:00:00+08:00",
+  "notes": [
+    "Dataset sampel diambil dari payload publik halaman PM2.5 BMKG untuk kebutuhan demonstrasi sistem fuzzy.",
+    "Gunakan npm run crawl:bmkg untuk memperbarui data live ke data/bmkg_pm25_live.json."
+  ],
+  "records": [
+    { "location": "Kemayoran", "hour": "14.00 WIB", "pm25": 33.4, "condition": "Sedang", "lat": -6.15599, "lon": 106.84251 },
+    { "location": "Batam", "hour": "14.00 WIB", "pm25": 28.5, "condition": "Sedang", "lat": 1.124, "lon": 104.126 },
+    { "location": "Musi 2 Palembang", "hour": "14.00 WIB", "pm25": 20.9, "condition": "Sedang", "lat": -3.031, "lon": 104.72 },
+    { "location": "Talang Betutu Palembang", "hour": "14.00 WIB", "pm25": 18.6, "condition": "Sedang", "lat": -2.94, "lon": 104.7 },
+    { "location": "Semarang", "hour": "14.00 WIB", "pm25": 14.6, "condition": "Baik", "lat": -6.985, "lon": 110.381 },
+    { "location": "Medan", "hour": "14.00 WIB", "pm25": 13.3, "condition": "Baik", "lat": 3.59, "lon": 98.85 },
+    { "location": "Maros", "hour": "14.00 WIB", "pm25": 13.1, "condition": "Baik", "lat": -4.997, "lon": 119.57 },
+    { "location": "Kubu Raya", "hour": "14.00 WIB", "pm25": 11.5, "condition": "Baik", "lat": -0.14, "lon": 109.45 },
+    { "location": "Muaro Jambi", "hour": "14.00 WIB", "pm25": 9.7, "condition": "Baik", "lat": -1.635, "lon": 103.646 },
+    { "location": "Kototabang", "hour": "14.00 WIB", "pm25": 9.4, "condition": "Baik", "lat": -0.251, "lon": 100.382 },
+    { "location": "Banjarbaru", "hour": "14.00 WIB", "pm25": 8.9, "condition": "Baik", "lat": -3.475, "lon": 114.856 },
+    { "location": "Malang", "hour": "14.00 WIB", "pm25": 7.9, "condition": "Baik", "lat": -7.901, "lon": 112.598 },
+    { "location": "Mempawah", "hour": "14.00 WIB", "pm25": 7.6, "condition": "Baik", "lat": 0.124, "lon": 110.456 },
+    { "location": "Sintang", "hour": "14.00 WIB", "pm25": 5.8, "condition": "Baik", "lat": 0.066, "lon": 111.477 },
+    { "location": "Sleman", "hour": "14.00 WIB", "pm25": 5.3, "condition": "Baik", "lat": -7.731, "lon": 110.354 },
+    { "location": "Pekanbaru", "hour": "14.00 WIB", "pm25": 5.2, "condition": "Baik", "lat": 0.46667, "lon": 101.4666 },
+    { "location": "Samarinda", "hour": "14.00 WIB", "pm25": 2.6, "condition": "Baik", "lat": -0.4825, "lon": 117.1563 },
+    { "location": "Indrapuri", "hour": "14.00 WIB", "pm25": 2.3, "condition": "Baik", "lat": 5.404, "lon": 95.475 },
+    { "location": "Pesawaran", "hour": "14.00 WIB", "pm25": 2.3, "condition": "Baik", "lat": -5.17, "lon": 105.178 },
+    { "location": "Pangkalanbun", "hour": "14.00 WIB", "pm25": 0.8, "condition": "Baik", "lat": -2.704, "lon": 111.676 },
+    { "location": "Sorong", "hour": "14.00 WIB", "pm25": 0.7, "condition": "Baik", "lat": -0.883, "lon": 131.298 }
+  ]
+}

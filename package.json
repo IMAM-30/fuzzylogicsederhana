@@ -1,0 +1,24 @@
+{
+  "name": "fuzzylogicsederhana",
+  "version": "1.0.0",
+  "description": "Sistem pakar fuzzy Mamdani untuk rekomendasi risiko aktivitas luar ruangan berdasarkan PM2.5 BMKG.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "serve": "python3 -m http.server 4173 -d docs",
+    "test": "node --test",
+    "check": "node --check src/fuzzyEngine.js && node --check src/app.js && node --check scripts/crawl-bmkg-pm25.mjs && node --check scripts/sync-docs.mjs",
+    "build:docs": "node scripts/sync-docs.mjs",
+    "crawl:bmkg": "node scripts/crawl-bmkg-pm25.mjs --out docs/data/bmkg_pm25_live.json"
+  },
+  "keywords": [
+    "fuzzy",
+    "mamdani",
+    "sistem-pakar",
+    "pm25",
+    "bmkg"
+  ],
+  "author": "Imam Hudzaifah",
+  "license": "MIT",
+  "devDependencies": {}
+}

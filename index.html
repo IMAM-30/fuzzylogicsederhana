@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Sistem pakar Fuzzy Mamdani untuk rekomendasi risiko aktivitas luar ruangan berdasarkan data PM2.5 BMKG."
+    />
+    <title>Fuzzy PM2.5 Outdoor Risk</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="src/styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="workspace" aria-labelledby="page-title">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Sistem Pakar Fuzzy Mamdani</p>
+            <h1 id="page-title">Rekomendasi Risiko Aktivitas Luar Ruangan Berbasis PM2.5</h1>
+          </div>
+          <div class="source-badge">
+            <span>Dataset</span>
+            <strong>BMKG PM2.5</strong>
+          </div>
+        </header>
+
+        <section class="summary-strip" aria-label="Ringkasan dataset">
+          <div>
+            <span>Lokasi terpantau</span>
+            <strong id="station-count">-</strong>
+          </div>
+          <div>
+            <span>Rata-rata PM2.5</span>
+            <strong id="average-pm25">-</strong>
+          </div>
+          <div>
+            <span>Lokasi tertinggi</span>
+            <strong id="highest-location">-</strong>
+          </div>
+        </section>
+
+        <section class="control-grid">
+          <form class="panel input-panel" id="risk-form">
+            <div class="panel-heading">
+              <h2>Input Pengguna</h2>
+              <button type="button" id="sync-selected" class="icon-button" title="Gunakan data kota terpilih" aria-label="Gunakan data kota terpilih">
+                <span aria-hidden="true">↻</span>
+              </button>
+            </div>
+
+            <label class="field">
+              <span>Lokasi BMKG</span>
+              <select id="location-select" name="location"></select>
+            </label>
+
+            <label class="field">
+              <span>PM2.5 aktual (µg/m³)</span>
+              <div class="range-row">
+                <input id="pm25-range" type="range" min="0" max="350" step="0.1" />
+                <input id="pm25-input" type="number" min="0" max="500" step="0.1" />
+              </div>
+            </label>
+
+            <label class="field">
+              <span>Durasi aktivitas luar ruangan</span>
+              <div class="range-row">
+                <input id="duration-range" type="range" min="0" max="8" step="0.25" />
+                <input id="duration-input" type="number" min="0" max="24" step="0.25" />
+              </div>
+            </label>
+
+            <fieldset class="field">
+              <legend>Intensitas aktivitas</legend>
+              <div class="segmented" id="intensity-group">
+                <label><input type="radio" name="intensity" value="1" checked /> Ringan</label>
+                <label><input type="radio" name="intensity" value="2" /> Sedang</label>
+                <label><input type="radio" name="intensity" value="3" /> Berat</label>
+              </div>
+            </fieldset>
+
+            <fieldset class="field">
+              <legend>Kondisi pengguna</legend>
+              <div class="segmented" id="sensitivity-group">
+                <label><input type="radio" name="sensitivity" value="1" checked /> Normal</label>
+                <label><input type="radio" name="sensitivity" value="2" /> Sensitif</label>
+                <label><input type="radio" name="sensitivity" value="3" /> Sangat sensitif</label>
+              </div>
+            </fieldset>
+          </form>
+
+          <section class="panel result-panel" aria-live="polite">
+            <div class="risk-gauge" id="risk-gauge">
+              <div>
+                <span id="risk-score">0</span>
+                <small>/100</small>
+              </div>
+            </div>
+            <div class="risk-copy">
+              <p class="eyebrow" id="pm-category">Kategori PM2.5</p>
+              <h2 id="risk-label">-</h2>
+              <p id="recommendation">-</p>
+            </div>
+          </section>
+        </section>
+
+        <section class="analysis-grid">
+          <section class="panel">
+            <div class="panel-heading">
+              <h2>Derajat Keanggotaan Input</h2>
+            </div>
+            <div class="membership-list" id="membership-list"></div>
+          </section>
+
+          <section class="panel">
+            <div class="panel-heading">
+              <h2>Rule Aktif</h2>
+            </div>
+            <ol class="rule-list" id="rule-list"></ol>
+          </section>
+        </section>
+
+        <section class="panel dataset-panel">
+          <div class="panel-heading">
+            <div>
+              <h2>Data PM2.5 Terbaru di Aplikasi</h2>
+              <p id="dataset-meta">Memuat dataset...</p>
+            </div>
+            <a href="https://www.bmkg.go.id/kualitas-udara/pm25/" target="_blank" rel="noreferrer">Sumber BMKG</a>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Lokasi</th>
+                  <th>Jam</th>
+                  <th>PM2.5</th>
+                  <th>Kondisi BMKG</th>
+                </tr>
+              </thead>
+              <tbody id="dataset-table"></tbody>
+            </table>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <script type="module" src="src/app.js"></script>
+  </body>
+</html>

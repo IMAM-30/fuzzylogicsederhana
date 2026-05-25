@@ -1,0 +1,196 @@
+{
+  "sourceName": "BMKG - Konsentrasi Partikulat PM2.5",
+  "sourceUrl": "https://www.bmkg.go.id/kualitas-udara/pm25/",
+  "snapshotAt": "2026-05-25T09:06:48.629Z",
+  "records": [
+    {
+      "fileName": "pm25_kmy3.xml",
+      "location": "Kemayoran",
+      "hour": "14.00 WIB",
+      "pm25": 33.4,
+      "condition": "Sedang",
+      "lat": -6.15599,
+      "lon": 106.84251
+    },
+    {
+      "fileName": "pm25_btm2.xml",
+      "location": "Batam",
+      "hour": "14.00 WIB",
+      "pm25": 28.5,
+      "condition": "Sedang",
+      "lat": 1.124,
+      "lon": 104.126
+    },
+    {
+      "fileName": "pm25_plb4.xml",
+      "location": "Musi 2 Palembang",
+      "hour": "14.00 WIB",
+      "pm25": 20.9,
+      "condition": "Sedang",
+      "lat": -3.031,
+      "lon": 104.72
+    },
+    {
+      "fileName": "pm25_pl3.xml",
+      "location": "Talang Betutu Palembang",
+      "hour": "14.00 WIB",
+      "pm25": 18.6,
+      "condition": "Sedang",
+      "lat": -2.94,
+      "lon": 104.7
+    },
+    {
+      "fileName": "pm25_smg.xml",
+      "location": "Semarang",
+      "hour": "14.00 WIB",
+      "pm25": 14.6,
+      "condition": "Baik",
+      "lat": -6.985,
+      "lon": 110.381
+    },
+    {
+      "fileName": "pm25_mdn2.xml",
+      "location": "Medan",
+      "hour": "14.00 WIB",
+      "pm25": 13.3,
+      "condition": "Baik",
+      "lat": 3.59,
+      "lon": 98.85
+    },
+    {
+      "fileName": "pm25_mrs.xml",
+      "location": "Maros",
+      "hour": "14.00 WIB",
+      "pm25": 13.1,
+      "condition": "Baik",
+      "lat": -4.997,
+      "lon": 119.57
+    },
+    {
+      "fileName": "pm25_spd.xml",
+      "location": "Kubu Raya",
+      "hour": "14.00 WIB",
+      "pm25": 11.5,
+      "condition": "Baik",
+      "lat": -0.14,
+      "lon": 109.45
+    },
+    {
+      "fileName": "pm25_jm4.xml",
+      "location": "Muaro Jambi",
+      "hour": "14.00 WIB",
+      "pm25": 9.7,
+      "condition": "Baik",
+      "lat": -1.635,
+      "lon": 103.646
+    },
+    {
+      "fileName": "pm25_ktb2.xml",
+      "location": "Kototabang",
+      "hour": "14.00 WIB",
+      "pm25": 9.4,
+      "condition": "Baik",
+      "lat": -0.251,
+      "lon": 100.382
+    },
+    {
+      "fileName": "pm25_bjb2.xml",
+      "location": "Banjarbaru",
+      "hour": "14.00 WIB",
+      "pm25": 8.9,
+      "condition": "Baik",
+      "lat": -3.475,
+      "lon": 114.856
+    },
+    {
+      "fileName": "pm25_krp.xml",
+      "location": "Malang",
+      "hour": "14.00 WIB",
+      "pm25": 7.9,
+      "condition": "Baik",
+      "lat": -7.901,
+      "lon": 112.598
+    },
+    {
+      "fileName": "pm25_ptn2.xml",
+      "location": "Mempawah",
+      "hour": "14.00 WIB",
+      "pm25": 7.6,
+      "condition": "Baik",
+      "lat": 0.124,
+      "lon": 110.456
+    },
+    {
+      "fileName": "pm25_stg.xml",
+      "location": "Sintang",
+      "hour": "14.00 WIB",
+      "pm25": 5.8,
+      "condition": "Baik",
+      "lat": 0.066,
+      "lon": 111.477
+    },
+    {
+      "fileName": "pm25_yky.xml",
+      "location": "Sleman",
+      "hour": "14.00 WIB",
+      "pm25": 5.3,
+      "condition": "Baik",
+      "lat": -7.731,
+      "lon": 110.354
+    },
+    {
+      "fileName": "pm25_pk2.xml",
+      "location": "Pekanbaru",
+      "hour": "14.00 WIB",
+      "pm25": 5.2,
+      "condition": "Baik",
+      "lat": 0.46667,
+      "lon": 101.4666
+    },
+    {
+      "fileName": "pm25_sm2.xml",
+      "location": "Samarinda",
+      "hour": "14.00 WIB",
+      "pm25": 2.6,
+      "condition": "Baik",
+      "lat": -0.4825,
+      "lon": 117.1563
+    },
+    {
+      "fileName": "pm25_idp2.xml",
+      "location": "Indrapuri",
+      "hour": "14.00 WIB",
+      "pm25": 2.3,
+      "condition": "Baik",
+      "lat": 5.404,
+      "lon": 95.475
+    },
+    {
+      "fileName": "pm25_msg.xml",
+      "location": "Pesawaran",
+      "hour": "14.00 WIB",
+      "pm25": 2.3,
+      "condition": "Baik",
+      "lat": -5.17,
+      "lon": 105.178
+    },
+    {
+      "fileName": "pm25_pkn2.xml",
+      "location": "Pangkalanbun",
+      "hour": "14.00 WIB",
+      "pm25": 0.8,
+      "condition": "Baik",
+      "lat": -2.704,
+      "lon": 111.676
+    },
+    {
+      "fileName": "pm25_srg.xml",
+      "location": "Sorong",
+      "hour": "14.00 WIB",
+      "pm25": 0.7,
+      "condition": "Baik",
+      "lat": -0.883,
+      "lon": 131.298
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+node_modules/
+data/bmkg_pm25_live.json
+.DS_Store
+npm-debug.log*
